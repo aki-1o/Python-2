@@ -1,0 +1,25 @@
+dataframe
+    read_csv, to_csv
+    shape, size, head, tail, sample, ...
+    set_index, reset_index
+    (inplace = True)
+    unique, nunique, count_values
+    loc, iloc (we cannot pass name in iloc but we can pass slicing in both)
+    
+    sorting
+        sort index, sort value
+
+    statical analysis
+        describe, corelation, scatter_matrix
+        cross tab, parallel coordinates
+    
+    transformation
+        merge, concate
+        apply, astype, replace
+
+    filtering
+        outliers 
+        isna
+        dropna
+        drop  
+        groupBy()
